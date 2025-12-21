@@ -1,17 +1,33 @@
 ---
 ---
 
-@misc{ahasan2024dmcodecdistillingmultimodalrepresentations,
-      title={DM-Codec: Distilling Multimodal Representations for Speech Tokenization}, 
-      author={Md Mubtasim Ahasan and Md Fahim and Tasnim Mohiuddin and A K M Mahbubur Rahman and Aman Chadha and Tariq Iqbal and M Ashraful Amin and Md Mofijul Islam and Amin Ahsan Ali},
-      year={2025},
-      eprint={2410.15017},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2410.15017}, 
-      abstract={Recent advancements in speech-language models have yielded significant improvements in speech tokenization and synthesis. However, effectively mapping the complex, multidimensional attributes of speech into discrete tokens remains challenging. This process demands acoustic, semantic, and contextual information for precise speech representations. Existing speech representations generally fall into two categories: acoustic tokens from audio codecs and semantic tokens from speech self-supervised learning models. Although recent efforts have unified acoustic and semantic tokens for improved performance, they overlook the crucial role of contextual representation in comprehensive speech modeling. Our empirical investigations reveal that the absence of contextual representations results in elevated Word Error Rate (WER) and Word Information Lost (WIL) scores in speech transcriptions. To address these limitations, we propose two novel distillation approaches: (1) a language model (LM)-guided distillation method that incorporates contextual information, and (2) a combined LM and self-supervised speech model (SM)-guided distillation technique that effectively distills multimodal representations (acoustic, semantic, and contextual) into a comprehensive speech tokenizer, termed DM-Codec. The DM-Codec architecture adopts a streamlined encoder-decoder framework with a Residual Vector Quantizer (RVQ) and incorporates the LM and SM during the training process. Experiments show DM-Codec significantly outperforms state-of-the-art speech tokenization models, reducing WER by up to 13.46%, WIL by 9.82%, and improving speech quality by 5.84% and intelligibility by 1.85% on the LibriSpeech benchmark dataset.},
-      html={https://arxiv.org/abs/2410.15017}, 
-      pdf={https://arxiv.org/pdf/2410.15017},
+@inproceedings{ahasan-etal-2025-dm,
+      title = "{DM}-Codec: Distilling Multimodal Representations for Speech Tokenization",
+      author = "Ahasan, Md Mubtasim  and
+      Fahim, Md  and
+      Mohiuddin, Tasnim  and
+      Rahman, A K M Mahbubur  and
+      Chadha, Aman  and
+      Iqbal, Tariq  and
+      Amin, M Ashraful  and
+      Islam, Md Mofijul  and
+      Ali, Amin Ahsan",
+      editor = "Christodoulopoulos, Christos  and
+      Chakraborty, Tanmoy  and
+      Rose, Carolyn  and
+      Peng, Violet",
+      booktitle = "Findings of the Association for Computational Linguistics: EMNLP 2025",
+      month = nov,
+      year = "2025",
+      address = "Suzhou, China",
+      publisher = "Association for Computational Linguistics",
+      url = "https://aclanthology.org/2025.findings-emnlp.1394/",
+      doi = "10.18653/v1/2025.findings-emnlp.1394",
+      pages = "25580--25602",
+      ISBN = "979-8-89176-335-7",
+      abstract = "Recent advancements in speech-language models have yielded significant improvements in speech tokenization and synthesis. However, effectively mapping the complex, multidimensional attributes of speech into discrete tokens remains challenging. This process demands acoustic, semantic, and contextual information for precise speech representations. Existing speech representations generally fall into two categories: acoustic tokens from audio codecs and semantic tokens from speech self-supervised learning models. Although recent efforts have unified acoustic and semantic tokens for improved performance, they overlook the crucial role of contextual representation in comprehensive speech modeling. Our empirical investigations reveal that the absence of contextual representations results in elevated Word Error Rate (WER) and Word Information Lost (WIL) scores in speech transcriptions. To address these limitations, we propose two novel distillation approaches: (1) a language model (LM)-guided distillation method that incorporates contextual information, and (2) a combined LM and self-supervised speech model (SM)-guided distillation technique that effectively distills multimodal representations (acoustic, semantic, and contextual) into a comprehensive speech tokenizer, termed DM-Codec. The DM-Codec architecture adopts a streamlined encoder-decoder framework with a Residual Vector Quantizer (RVQ) and incorporates the LM and SM during the training process. Experiments show DM-Codec significantly outperforms state-of-the-art speech tokenization models, reducing WER by up to 13.46{\%}, WIL by 9.82{\%}, and improving speech quality by 5.84{\%} and intelligibility by 1.85{\%} on the LibriSpeech benchmark dataset.",
+      html={https://aclanthology.org/2025.findings-emnlp.1394/}, 
+      pdf={https://aclanthology.org/2025.findings-emnlp.1394.pdf},
       selected={true},
       abbr={EMNLP 2025},
       preview={dmcodec.png},
@@ -32,5 +48,24 @@
       selected={true},
       abbr={Preprint},
       preview={fusecodec.png},
-      code={https://github.com/mubtasimahasan/FuseCodec} 
+      code={https://github.com/mubtasimahasan/FuseCodec},
+      month = {September} 
+}
+
+@misc{ahmed2025bappabenchmarkingagentsplans,
+      title={BAPPA: Benchmarking Agents, Plans, and Pipelines for Automated Text-to-SQL Generation}, 
+      author={Fahim Ahmed and Md Mubtasim Ahasan and Jahir Sadik Monon and Muntasir Wahed and M Ashraful Amin and A K M Mahbubur Rahman and Amin Ahsan Ali},
+      year={2025},
+      eprint={2511.04153},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2511.04153}, 
+      abstract={Text-to-SQL systems provide a natural language interface that can enable even laymen to access information stored in databases. However, existing Large Language Models (LLM) struggle with SQL generation from natural instructions due to large schema sizes and complex reasoning. Prior work often focuses on complex, somewhat impractical pipelines using flagship models, while smaller, efficient models remain overlooked. In this work, we explore three multi-agent LLM pipelines, with systematic performance benchmarking across a range of small to large open-source models: (1) Multi-agent discussion pipeline, where agents iteratively critique and refine SQL queries, and a judge synthesizes the final answer; (2) Planner-Coder pipeline, where a thinking model planner generates stepwise SQL generation plans and a coder synthesizes queries; and (3) Coder-Aggregator pipeline, where multiple coders independently generate SQL queries, and a reasoning agent selects the best query. Experiments on the Bird-Bench Mini-Dev set reveal that Multi-Agent discussion can improve small model performance, with up to 10.6% increase in Execution Accuracy for Qwen2.5-7b-Instruct seen after three rounds of discussion. Among the pipelines, the LLM Reasoner-Coder pipeline yields the best results, with DeepSeek-R1-32B and QwQ-32B planners boosting Gemma 3 27B IT accuracy from 52.4% to the highest score of 56.4%.},
+      html={https://arxiv.org/abs/2511.04153}, 
+      pdf={https://arxiv.org/abs/2511.04153},
+      selected={true},
+      abbr={Preprint},
+      preview={bappa.png},
+      code={https://github.com/treeDweller98/bappa-sql},
+      month={November} 
 }
