@@ -3,7 +3,6 @@ layout: post
 title: "Paper Review on J-Lens and Global Workspace in Language Models"
 date: 2026-08-24 10:30:00
 description: A review of the Jacobian Lens, verbalizable representations, internal reasoning, and their implications for AI alignment.
-tags: paper-review
 categories: paper-review
 ---
 

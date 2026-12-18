@@ -3,7 +3,6 @@ layout: post
 title: "Paper Review on Emotion Representations in Large Language Models"
 date: 2026-04-27 10:30:00
 description: A review of emotion representations, activation steering, and their influence on LLM behavior.
-tags: paper-review
 categories: paper-review
 ---
 

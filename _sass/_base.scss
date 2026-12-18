@@ -40,7 +40,7 @@ table.table a {
   color: var(--global-theme-color);
 
   &:hover {
-    color: var(--global-theme-color);
+    color: var(--link-hover-color);
     text-decoration: underline;
   }
 
@@ -203,7 +203,51 @@ ul.task-list input[type="checkbox"] {
   color: var(--global-theme-color);
 }
 
-// Profile
+// Homepage and news archive
+.about {
+  .clearfix > p {
+    line-height: 1.6;
+  }
+
+  h2 {
+    font-weight: 400;
+  }
+
+  .profile-photo {
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba($black-color, 0.14);
+  }
+
+  .publications {
+    margin-top: 1.25rem;
+  }
+}
+
+.news-highlight {
+  color: var(--news-highlight-color);
+  font-weight: 500;
+}
+
+.news .table {
+  th,
+  td {
+    padding-block: 0.4rem;
+  }
+
+  th {
+    width: 1%;
+    padding-right: clamp(0.5rem, 2vw, 1.5rem);
+    white-space: nowrap;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: color-mix(in srgb, var(--global-text-color) 70%, var(--global-bg-color));
+  }
+
+  td {
+    color: var(--global-text-color);
+    overflow-wrap: anywhere;
+  }
+}
 
 .profile {
   width: 100%;
@@ -396,7 +440,11 @@ ul.task-list input[type="checkbox"] {
   text-align: center;
 
   .contact-icons {
-    font-size: 4rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    font-size: 3.2rem;
 
     a {
       i::before {
@@ -476,6 +524,7 @@ footer.sticky-bottom {
   font-size: 0.9rem;
 
   .container {
+    color: color-mix(in srgb, var(--global-text-color) 75%, var(--global-bg-color));
     text-align: center;
   }
 }
@@ -536,12 +585,15 @@ footer.sticky-bottom {
 
 .tag-category-list {
   border-bottom: 1px solid var(--global-divider-color);
-  text-align: center;
+  text-align: left;
   padding-top: 1rem;
 
   ul {
-    justify-content: center;
     display: flow-root;
+
+    li:first-child {
+      padding-left: 0;
+    }
 
     p,
     li {
@@ -689,7 +741,8 @@ footer.sticky-bottom {
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
+    font-weight: 400;
+    color: color-mix(in srgb, var(--global-text-color) 60%, var(--global-bg-color));
     border-top: 1px solid var(--global-divider-color);
     padding-top: 1rem;
     margin-top: 2rem;
@@ -702,17 +755,35 @@ footer.sticky-bottom {
     margin-top: 0;
 
     li {
-      margin-bottom: 1rem;
+      margin-bottom: 1.5rem;
+      overflow-wrap: anywhere;
 
       .preview {
+        height: auto;
+        box-shadow: 0 1px 5px rgba($black-color, 0.14);
       }
 
       .abbr {
+        max-width: 15rem;
         margin-bottom: 0.5rem;
+
+        @media (min-width: 576px) {
+          flex: 0 0 max(8.5rem, 19.2%);
+          max-width: none;
+        }
+
+        figure {
+          margin-bottom: 0;
+        }
+
+        &.preprint abbr {
+          background-color: var(--preprint-color);
+        }
 
         abbr {
           display: inline-block;
-          background-color: var(--global-theme-color);
+          background-color: var(--venue-color, var(--global-theme-color));
+          box-shadow: none;
           margin-bottom: 0.5rem;
 
           a {
@@ -731,7 +802,7 @@ footer.sticky-bottom {
       }
 
       .title {
-        font-weight: bolder;
+        font-weight: 500;
       }
 
       .author {
@@ -745,7 +816,7 @@ footer.sticky-bottom {
         }
 
         > em {
-          border-bottom: 1px solid;
+          font-weight: 700;
           font-style: normal;
         }
 
@@ -762,16 +833,21 @@ footer.sticky-bottom {
       }
 
       .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin-top: 0.4rem;
+
         a.btn {
           color: var(--global-text-color);
-          border: 1px solid var(--global-text-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
-          padding-top: 0.25rem;
-          padding-bottom: 0.25rem;
-          margin-left: 0;
+          border: 1px solid color-mix(in srgb, var(--global-text-color) 48%, var(--global-bg-color));
+          border-radius: 4px;
+          padding: 0.25rem 1.1rem;
+          margin: 0;
+          transition: color 0.18s ease, border-color 0.18s ease;
 
-          &:hover {
+          &:hover,
+          &:focus {
             color: var(--global-theme-color);
             border-color: var(--global-theme-color);
           }
