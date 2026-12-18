@@ -2,8 +2,8 @@
 layout: post
 title: "Paper Review - NaturalSpeech 3: Zero-Shot Speech Synthesis with Factorized Codec and Diffusion Models"
 date: 2024-06-09 11:30:00
-description: 
-tags: 
+description:
+tags:
 categories: paper-review
 thumbnail: assets/img/paper_review/naturalspeech3/1.png
 images:
@@ -44,4 +44,3 @@ I presented this paper at CCDS, IUB, where I had thoughtful discussions with lab
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/paper_review/naturalspeech3/21.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/paper_review/naturalspeech3/22.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
 </swiper-container>
- 

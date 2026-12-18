@@ -3,7 +3,7 @@ layout: post
 title: Essential Commands for Docker, Hugging Face CLI, Git, and Vim
 date: 2024-11-04 10:00:00
 description: A practical guide with frequently used commands across Docker, Hugging Face CLI, Git, and Vim.
-tags: 
+tags:
 categories: code
 featured: false
 ---
@@ -39,7 +39,7 @@ docker run --rm -it --gpus all \
 
 - `--gpus all` allocates all available GPUs.
 - `-v` mounts `/path/to/local/dir` to `/app` in the container.
-  
+
 #### 3. List Docker Images and Containers
 
 List all Docker images and running containers.

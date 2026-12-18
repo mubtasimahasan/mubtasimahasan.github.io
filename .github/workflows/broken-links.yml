@@ -42,11 +42,18 @@ jobs:
   link-checker:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v1.9.0
+        uses: lycheeverse/lychee-action@v2.0.2
         with:
+          lycheeVersion: v0.20.1
           fail: true
-          # removed md files that include liquid tags
-          args: --user-agent 'curl/7.54' --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --exclude-path _posts/2023-04-24-videos.md --verbose --no-progress './**/*.md' './**/*.html'
+          # Jekyll resolves Liquid paths in the rendered-site check.
+          # LessWrong returns 429 to automated requests for this verified article.
+          args: >-
+            --max-retries 3 --retry-wait-time 2 --verbose --no-progress
+            --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md
+            --exclude-path _posts_templates --exclude-path _pages/about_einstein.md
+            --exclude '^https://www[.]lesswrong[.]com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens$'
+            './**/*.md' './**/*.html'
