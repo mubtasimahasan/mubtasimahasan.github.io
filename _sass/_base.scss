@@ -49,6 +49,19 @@ table.table a {
   }
 }
 
+a.research-link {
+  color: inherit;
+  text-decoration: underline dotted 1px;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+a.research-link:hover,
+a.research-link:focus {
+  color: var(--global-theme-color);
+  text-decoration-style: solid;
+}
+
 .table-dark {
   background-color: transparent;
   &.table-bordered {

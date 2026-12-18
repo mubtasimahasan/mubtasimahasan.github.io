@@ -34,6 +34,44 @@
       code={https://github.com/mubtasimahasan/DM-Codec}
 }
 
+@misc{ahasan2026emotionsteering,
+      title={Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects},
+      author={Md Mubtasim Ahasan and Akm Moshiur Rahman Mazumder and Sami Rashid and Syed Mohaiminul Hoque and A K M Mahbubur Rahman and Amin Ahsan Ali},
+      abstract={Large language models represent emotions as linear directions that identify emotions in text and steer generation. Steering activations along these directions controls the emotional tone of model responses, but has been tested mainly in English. Emotion representations are shared across languages, yet whether this shared structure enables cross-lingual steering remains untested, particularly for low-resource languages. We investigate this question across five open-weight models, extracting vectors for 20 emotions from stories written natively in English, Spanish, Chinese, Hindi, Bangla and Swahili. Emotion steering transfers across all tested language pairs without changing the output language: non-native vectors achieve 61-131% of the native steering effect, with English vectors matching or outperforming native vectors on Bangla, Hindi and Swahili text. This transfer accompanies a shared emotion geometry that tracks steering behaviour beyond general semantic alignment. The low-resource languages Bangla and Swahili nevertheless exhibit weaker directional coherence, and Bangla text responds less to steering, a limitation that cross-lingual transfer alone does not overcome. Fine-tuning a model on Bangla emotional stories strengthens both coherence and steering, whereas matched fine-tuning without emotional content does not. At the steering strengths used, emotion vectors preserve knowledge, answer quality and sycophancy, cost little beyond a random push of the same size, and keep refusal intact when combined with a small refusal component. Emotion steering thus transfers across languages, and its strength depends on how well each language is represented.},
+      year={2026},
+      month={December},
+      eprint={2612.14333},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.14333},
+      html={https://arxiv.org/abs/2612.14333},
+      pdf={https://arxiv.org/pdf/2612.14333},
+      selected={true},
+      abbr={Preprint},
+      preview={emotion-steering.png},
+      code={https://github.com/mubtasimahasan/emotion-activation-steering}
+}
+
+@misc{ahasan2026upbeat,
+      title={UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation},
+      author={Md Mubtasim Ahasan and Pranjal Kumar Nandi and Aman Chadha and Amin Ahsan Ali and Md Mofijul Islam and A K M Mahbubur Rahman},
+      abstract={Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over the whole window, gives every frame access to later speech despite a causal mask, and a symmetric motion decoder makes each frame depend on motion generated after it. To measure such leaks, we propose an end-to-end look-ahead audit that replaces the audio after a cut point with noise and finds the first output frame that changes. Using this approach, we show that even state-of-the-art causal models depend on future speech, one of them by at least 6.9 s. We also propose UpBeat, a streaming co-speech motion model with zero audio look-ahead, built on causally streamed speech representations and a causal residual-VQ motion decoder. To address the missing future context, we introduce on-policy privileged distillation, which trains UpBeat on its own guided rollouts with a token-level KL divergence to an offline teacher that observes the future speech context, while UpBeat observes only past speech. At inference, uncertainty-adaptive guidance lets the model rely more on speech when unsure what comes next. In addition, we build E3D-Online, an online conversational benchmark with speaking and listening subsets and a signed lead/lag timing metric. Our experiments show that on E3D-Online, UpBeat doubles the speech-motion retrieval accuracy of the strongest prior method, EMAGE (33.2% vs. 16.6%), although EMAGE observes 2 s of future speech. It also removes the 67 ms lag of our online baseline without distillation. On BEAT2, UpBeat outperforms StreamTalk run with zero look-ahead in FGD, and its beat consistency is closer to real motion than that of the offline EMAGE and LoM.},
+      year={2026},
+      month={December},
+      eprint={2612.12298},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.12298},
+      html={https://arxiv.org/abs/2612.12298},
+      pdf={https://arxiv.org/pdf/2612.12298},
+      selected={true},
+      abbr={Preprint},
+      preview={upbeat.png},
+      code={https://github.com/mubtasimahasan/UpBeat},
+      project={https://mubtasimahasan.github.io/UpBeat/},
+      weights={https://huggingface.co/mubtasim/UpBeat}
+}
+
 @misc{ahasan2025fusecodecsemanticcontextualfusionsupervision,
       title={FuseCodec: Semantic-Contextual Fusion and Supervision for Neural Codecs}, 
       author={Md Mubtasim Ahasan and Rafat Hasan Khan and Tasnim Mohiuddin and Aman Chadha and Tariq Iqbal and M Ashraful Amin and Amin Ahsan Ali and Md Mofijul Islam and A K M Mahbubur Rahman},
