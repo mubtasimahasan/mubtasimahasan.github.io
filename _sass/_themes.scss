@@ -12,6 +12,7 @@
   --global-theme-color: #{$my-light-color};
   --preprint-color: #58756d;
   --news-highlight-color: #a74732;
+  --availability-color: #315c4d;
   --global-hover-color: #{$my-light-hover-color};
   --link-hover-color: var(--global-hover-color);
   --global-hover-text-color: #{$white-color};
@@ -86,6 +87,7 @@ html[data-theme="dark"] {
   --venue-color: #ac584a;
   --preprint-color: #82605b;
   --news-highlight-color: #ffc45c;
+  --availability-color: #e3aa98;
   --global-hover-color: #{$my-dark-hover-color};
   --link-hover-color: var(--global-theme-color);
   --global-hover-text-color: #{$white-color};

@@ -21,4 +21,4 @@ Hi, I’m Mubtasim (<a href="https://www.google.com/search?q=مُبْتَسِم+
 
 I am broadly interested in representation learning and model interpretability. My research focuses on how models can learn better representations from different sources of information and how we can use these representations to understand and control model behavior. I have explored these ideas through <a class="research-link" href="https://aclanthology.org/2025.findings-emnlp.1394/">speech tokenization and synthesis</a>, <a class="research-link" href="https://arxiv.org/abs/2509.11425">multimodal alignment</a>, <a class="research-link" href="https://mubtasimahasan.github.io/UpBeat/">streaming co-speech motion generation</a>, and <a class="research-link" href="https://arxiv.org/abs/2612.14333">activation steering in language models</a>.
 
-**I am actively seeking research collaborations and Ph.D. opportunities.**
+<span class="availability-statement">I am exploring Ph.D. opportunities and research collaborations.</span>
